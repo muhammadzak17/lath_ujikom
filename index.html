@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./vendor/bs/bs.min.css" />
+    <title>Website Resmi SMKN 4 Tasikmalaya</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f9fafb;
+      }
+
+      footer {
+        background-color: #0606ff;
+        color: white;
+        font-weight: bold;
+        padding: 2rem 0;
+      }
+
+      .navbar-custom {
+        background-color: #0d6efd;
+      }
+
+      .navbar-custom .nav-link {
+        color: white;
+        transition: color 0.3s ease;
+      }
+
+      .navbar-custom .nav-link.active {
+        font-weight: bold;
+        text-decoration: underline;
+      }
+
+      .navbar-custom .nav-link:hover {
+        color: #dcdcdc;
+      }
+
+      h2 {
+        text-decoration: underline;
+        margin-bottom: 1.5rem;
+      }
+
+      /* Animasi fade-in sederhana */
+      .fade-in {
+        opacity: 0;
+        animation: fadeIn 1s forwards;
+      }
+
+      .fade-in-delay-1 {
+        animation-delay: 0.3s;
+      }
+
+      .fade-in-delay-2 {
+        animation-delay: 0.6s;
+      }
+
+      .fade-in-delay-3 {
+        animation-delay: 0.9s;
+      }
+
+      @keyframes fadeIn {
+        to {
+          opacity: 1;
+        }
+      }
+
+      /* Footer links style */
+      footer h5 {
+        margin-bottom: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container-fluid">
+      <!-- NAVBAR -->
+      <div class="row sticky-top fade-in">
+        <div class="col-12">
+          <nav class="navbar-custom d-flex justify-content-between align-items-center p-2 mb-3 rounded">
+            <!-- Logo -->
+            <img
+              src="./image/Logo_SMK_Negeri_4_Tasikmalaya.png"
+              alt="Logo SMKN 4"
+              width="45"
+              height="50"
+            />
+
+            <!-- Menu -->
+            <ul class="nav">
+              <li class="nav-item">
+                <a class="nav-link" href="#">Beranda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="profil.html">Profil</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="galeri.html">Galeri</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="eskul.html">Ekstrakurikuler</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <!-- END NAVBAR -->
+
+      <!-- BERITA -->
+      <div class="row fade-in fade-in-delay-1">
+        <div class="col-12">
+          <div class="text-center mb-4">
+            <h2>BERITA</h2>
+          </div>
+          <div class="row justify-content-center">
+            <div class="col-md-4 mb-3 d-flex justify-content-center">
+              <div class="card shadow" style="width: 18rem;">
+            <img width="100" height="100" src="https://img.icons8.com/ios-filled/100/literature.png" alt="literature"/>
+                <div class="card-body">
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-3 d-flex justify-content-center">
+              <div class="card shadow" style="width: 18rem;">
+                <img
+                  width="100"
+                  height="100"
+                  src="https://img.icons8.com/emoji/100/graduation-cap-emoji.png"
+                  alt="graduation-cap-emoji"
+                  class="mx-auto mt-3"
+                />
+                <div class="card-body">
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-3 d-flex justify-content-center">
+              <div class="card shadow" style="width: 18rem;">
+                <img width="100" height="100" src="https://img.icons8.com/ios-filled/100/task-completed.png" alt="task-completed"/>
+                <div class="card-body">
+                  <p class="card-text">
+                    Some quick example text to build on the card title and make
+                    up the bulk of the card’s content.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- END BERITA -->
+
+      <!-- GALERI -->
+      <div class="row mt-5 fade-in fade-in-delay-2">
+        <div class="col-12 text-center mb-4">
+          <h2>Galeri</h2>
+        </div>
+        <div class="row">
+          <div class="col-md-3 mb-3">
+            <div class="card h-100 shadow">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYw1x2DS8oly5buquP-_npiNkfvVpKSCH9vQ&s"
+                class="card-img-top"
+                alt="Galeri 1"
+              />
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="card h-100 shadow">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm_70eHMEI5Qh1bbVGhBAWhEK_ohfHcGFyIQ&s"
+                class="card-img-top"
+                alt="Galeri 2"
+              />
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="card h-100 shadow">
+              <img
+                src="https://static.promediateknologi.id/crop/0x0:0x0/750x500/webp/photo/p1/742/2024/10/10/sean-oulashin-KMn4VEeEPR8-unsplash-150843143.jpg"
+                class="card-img-top"
+                alt="Galeri 3"
+              />
+            </div>
+          </div>
+          <div class="col-md-3 mb-3">
+            <div class="card h-100 shadow">
+              <img
+                src="https://png.pngtree.com/thumb_back/fh260/background/20241114/pngtree-tranquil-sunset-scene-at-the-beach-with-waves-surging-over-sand-image_16594911.jpg"
+                class="card-img-top"
+                alt="Galeri 4"
+              />
+            </div>
+          </div>
+          <div class="col-12 text-center">
+            <a href="galeri.html" class="btn btn-primary mt-3">Lihat lebih banyak</a>
+          </div>
+        </div>
+      </div>
+      <!-- END GALERI -->
+
+      <!-- STATISTIK -->
+      <div class="row mt-5 fade-in fade-in-delay-3">
+        <div class="col-12 text-center mb-4">
+          <h2>Data Statistik</h2>
+        </div>
+        <div class="col-md-3 mb-3">
+          <div class="card text-center shadow">
+            <div class="card-body">
+              <p>Siswa</p>
+              <h1>100</h1>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-3">
+          <div class="card text-center shadow">
+            <div class="card-body">
+              <p>Guru</p>
+              <h1>10</h1>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-3">
+          <div class="card text-center shadow">
+            <div class="card-body">
+              <p>Rombel</p>
+              <h1>100</h1>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-3">
+          <div class="card text-center shadow">
+            <div class="card-body">
+              <p>Link Eksternal</p>
+              <h1>100</h1>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- END STATISTIK -->
+<div class="col-12 text-center mb-4">
+          <h2 class="judul">Kompetensi Keahlian</h2>
+        </div>
+      <div class="row text-center">
+        
+        <div class="col-6 col-md-4" data-aos="fade-up" data-aos-delay="500">     
+        <div class="p-3 mb-2 bg-success text-white">
+          <div class="card-body">
+            <h5>PPLG</h5>
+            </div>
+          </div>
+      </div>
+      <div class="col-6 col-md-4" data-aos="fade-up" data-aos-delay="500">     
+        <div class="p-3 mb-2 bg-primary text-white">
+          <div class="card-body">
+            <h5>TJKT</h5>
+            </div>
+          </div>
+      </div>
+      <div class="col-6 col-md-4" data-aos="fade-up" data-aos-delay="500">     
+        <div class="p-3 mb-2 bg-danger text-white">
+          <div class="card-body">
+            <h5>TBSM</h5>
+            </div>
+          </div>
+      </div>
+      
+     
+      <div class="row text-center">
+    <div class="col-6 col-md-6" data-aos="fade-up" data-aos-delay="500">     
+        <div class="p-3 mb-2 bg-warning text-white">
+          <div class="card-body">
+            <h5>DKV</h5>
+            </div>
+          </div>
+      </div>
+      <div class="col-6 col-md-6" data-aos="fade-up" data-aos-delay="500">     
+        <div class="p-3 mb-2 bg-secondary text-white">
+          <div class="card-body">
+            <h5>TOI</h5>
+            </div>
+          </div>
+      </div>
+      </div>
+      <!-- FOOTER -->
+      <footer class="mt-5 fade-in">
+        <div class="container">
+          <div class="row text-center text-md-start">
+            <div class="col-md-3 mb-3">
+              <h5>Alamat Sekolah</h5>
+              <p>
+                Jl. Depok, Sukamenak, Kec. Purbaratu,<br />
+                Kab. Tasikmalaya, Jawa Barat 46196
+              </p>
+            </div>
+            <div class="col-md-3 mb-3">
+              <h5>Lokasi</h5>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.2131636317513!2d108.25189907357232!3d-7.329939972086937!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f59eeb6bda36f%3A0xa9e724a275da6c2d!2sSMK%20Negeri%204%20Tasikmalaya!5e0!3m2!1sid!2sid!4v1755587900137!5m2!1sid!2sid"
+                width="220"
+                height="150"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <div class="col-md-3 mb-3">
+              <h5>SNS</h5>
+              <i class="bi bi-instagram">instagram</i>
+              <i class="bi bi-youtube">,youtube</i>
+
+            </div>
+            <div class="col-md-3 mb-3">
+              <h5>Link Eksternal</h5>
+              <p>Simdik, Dapodik, etc.</p>
+            </div>
+            <div class="col-12 text-center mt-4">
+              <p class="mb-0">&copy; 2025 SMK Negeri 4 Tasikmalaya. All rights reserved.</p>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <!-- END FOOTER -->
+    </div>
+
+    <script src="./vendor/bs/bs.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./vendor/bs/bs.min.css" />
+    <title>Website SMKN4 Profil SMKN</title>
+    <style>
+      /* Navbar dan Footer background biru */
+      .bg-blue {
+        background-color: #0008ff;
+      }
+      /* Text putih */
+      .text-white {
+        color: white;
+      }
+      /* Judul dengan garis bawah biru */
+      .judul {
+        border-bottom: 3px solid #1100ff;
+        padding-bottom: 8px;
+      }
+      /* Background abu muda untuk section */
+      .bg-light-grey {
+        background-color: rgb(210, 210, 210);
+      }
+      /* Teks biru */
+      .text-blue {
+        color: #007bff;
+      }
+
+      /* Animasi konsisten */
+      .fade-up {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeUpAnim 0.8s ease forwards;
+      }
+
+      /* Delay animasi bertahap */
+      .fade-up.delay-1 {
+        animation-delay: 0.1s;
+      }
+      .fade-up.delay-2 {
+        animation-delay: 0.3s;
+      }
+      .fade-up.delay-3 {
+        animation-delay: 0.5s;
+      }
+      .fade-up.delay-4 {
+        animation-delay: 0.7s;
+      }
+      .fade-up.delay-5 {
+        animation-delay: 0.9s;
+      }
+
+      @keyframes fadeUpAnim {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Hover untuk navbar link */
+      .nav-link:hover {
+        color: #d0d0ff;
+        transition: color 0.3s ease;
+      }
+
+      /* Card shadow and smooth transition */
+      .card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container-fluid">
+
+      <!-- NAVBAR -->
+      <div class="d-flex justify-content-between align-items-center mt-2 mb-1 bg-blue p-2 rounded sticky-top fade-up delay-1">
+        <img src="./image/Logo_SMK_Negeri_4_Tasikmalaya.png" alt="Logo SMKN 4" width="45" height="50" />
+        <ul class="nav ">
+          <li class="nav-item">
+            <a class="nav-link text-white" href="index.html">Beranda</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active text-white" href="profil.html">Profil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="galeri.html">Galeri</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="eskul.html">Ekstrakurikuler</a>
+          </li>
+        </ul>
+      </div>
+      <!-- AKHIR NAVBAR -->
+
+    < class="row">
+       <div class="col-12 text-center mb-4">
+          <h2 class="judul">Identitas Sekolah</h2>
+        </div>
+        <div class="col-md-10 offset-md-1 mt-3" data-aos="fade-left">
+          <h5>Nama :</h5>
+          <p>SMKN 4 Tasikmalaya</p>
+          <h5>NPSN :</h5>
+          <p>20276063</p>
+          <h5>Nomor Statistik Sekolah :</h5>
+          <p>401327810004</p>
+          <h5>Alamat :</h5>
+          <p>Jl Depok Kel. Sukamenak Kec. Purbaratu
+Kota Tasikmalaya 46196.</p>
+        </div>
+        <hr>
+        <div class="col-12 text-center mb-4">
+          <h2 class="judul">Pendidik Dan Tenaga Pendidik</h2>
+        </div>
+
+
+          <div class="container d-flex">
+            <div class="col-md-5 mb-3">
+          <div class="card ">
+            <div class="card-body">
+              <h4>Jumlah Guru PNS</h4>
+              <p>Laki-Laki : 7 orang</p>
+              <p>perempuan : 11 orang</p>
+              <h5>Total : 18 orang</h5>
+            </div>
+          </div>
+        </div>
+         <div class="col-md-5 mb-3 ms-5">
+          <div class="card ">
+            <div class="card-body">
+              <h4>Jumlah Guru Honorer</h4>
+              <p>Laki-Laki : 20 orang</p>
+              <p>perempuan : 10 orang</p>
+              <h5>Total : 30 orang</h5>
+            </div>
+          </div>
+        </div>
+        </div>
+        
+       
+    </div>
+
+      <!-- Judul Profil dengan background biru dan teks putih -->
+      <div class="row mb-3 fade-up delay-3">
+        <div class="col bg-black text-white p-3 rounded text-center">
+          <h4>Profil SMKN 4 Tasikmalaya</h4>
+        </div>
+      </div>
+    
+
+      <!-- Subjudul dengan background abu muda dan teks biru -->
+      <div class="row mb-4 fade-up delay-4">
+        <div class="col bg-light-grey p-2 rounded text-blue">
+          <h6>Profil</h6>
+        </div>
+      </div>
+
+      <!-- Sejarah Sekolah -->
+      <div class="row fade-up delay-5">
+        <div class="col-12 text-center mb-3">
+          <h2 class="judul">Sejarah Sekolah</h2>
+        </div>
+
+        <!-- Foto Kepala Sekolah -->
+        <div class="col-md-2 mb-3">
+          <img
+            src="https://www.smkn4-tsm.sch.id/images/ptk/kurniawan.jpg"
+            alt="Kepala Sekolah"
+            class="img-fluid rounded"
+            style="max-width: 160px;"
+          />
+        </div>
+
+        <!-- Teks sejarah -->
+        <div class="col-md-10" style="text-align: justify; line-height: 1.8;">
+          <p>
+            Sejalan dengan Program Pemerintah dibidang pendidikan Menengah Kejuruan pada saat itu yakni pemerataan akses ditambah pula dengan banyaknya keinginan masyarakat yang mengharapkan adanya SMK Negeri di daerah Kecamatan Purbaratu Kota Tasikmalaya, terutama untuk menampung tamatan dari SLTP yang ingin melanjutkan ke SMK maka beberapa tokoh masyarakat, unsur pejabat pemerintah di Kecamatan Purbaratu Kota Tasikmalaya mengusulkan kepada pemerintah Kota Tasikmalaya dan Pemerintah Provinsi Jawa Barat, agar berdirinya SMK Negeri di Kecamatan Purbaratu Kota Tasikmalaya.
+          </p>
+          <p>
+            Setelah melalui perjuangan yang sangat panjang dari berbagai pihak khususnya Disdik Kota Tasikmalaya dan pihak-pihak terkait lainnya sesuai prosedur dan ketentuan yang berlaku pada waktu itu dengan mengucapkan syukur Alhamdulillah akhirnya pada tahun pelajaran 2010/2011 SMK Negeri 4 Tasikmalaya mulai berdiri, pada awalnya membuka Kompetensi Keahlian Teknik Komputer dan Jaringan dengan pendaftar peserta Didik Baru pada waktu itu berjumlah 44 orang. Pada awalnya tempat belajar menumpang di SMP Negeri 17 Kota Tasikmalaya, dan sekolah induknya adalah SMK Negeri 2 Kota Tasikmalaya. Untuk Tenaga pendidik dan Tenaga Kependidikan masih dibantu sepenuhnya oleh kedua sekolah tersebut.
+          </p>
+          <p>
+            Pada tahun 2012 keluarlah surat Izin Pendirian berdasarkan keputusan kepala Badan Pelayanan Perizinan Terpadu Kota Tasikmalaya No. 420/9/SK-BPPT/2012 Tanggal 06 Februari 2012.
+          </p>
+        </div>
+      </div>
+
+      <div class="row fade-up delay-5 mt-4">
+        <div class="col">
+          <div class="card text-center">
+            <h3 class="card-header">Visi dan Misi SMK Negeri 4 Tasikmalaya</h3>
+            <div class="card-body">
+              <div class="card-body text-md-start">
+                <h5 class="card-title">Visi :</h5>
+              </div>
+
+              <p class="card-text">
+                "Dengan Berlandaskan Iman dan Taqwa Menghasilkan Tamatan yang Cerdas,Akhlak mulia, Kreatif, Aktif, Produktif (CAKAP)"
+              </p>
+
+              <div class="card-body text-md-start">
+                <h5 class="card-title">Misi :</h5>
+              </div>
+              <p class="card-text">
+                "Dengan Berlandaskan Iman dan Taqwa Menghasilkan Tamatan yang Cerdas,Akhlak mulia, Kreatif, Aktif, Produktif (CAKAP)"
+              </p>
+              <a href="visimisi.html" class="btn btn-primary">baca selengkapnya</a>
+            </div>
+            <div class="card-footer text-body-secondary">2 days ago</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Statistik -->
+      <div class="row mt-5 fade-up delay-5">
+        <div class="col-12 text-center mb-4">
+          <h2 class="judul">Data Statistik</h2>
+        </div>
+        <div class="col-md-3 mb-3">
+          <div class="card text-center">
+            <div class="card-body">
+              <p>Siswa</p>
+              <h1>100</h1>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-3">
+          <div class="card text-center">
+            <div class="card-body">
+              <p>Guru</p>
+              <h1>10</h1>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-3">
+          <div class="card text-center">
+            <div class="card-body">
+              <p>Rombel</p>
+              <h1>100</h1>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 mb-3">
+          <div class="card text-center">
+            <div class="card-body">
+              <p>Link Eksternal</p>
+              <h1>100</h1>
+            </div>
+          </div>
+        </div>
+      </div>
+        <div class="col-12 text-center mb-4">
+          <h2 class="judul">Kompetensi Keahlian</h2>
+        </div>
+      <div class="row text-center">
+        
+        <div class="col-6 col-md-4 shadow" data-aos="fade-up" data-aos-delay="500">     
+        <div class="p-3 mb-2 bg-success text-white">
+          <div class="card-body ">
+            <h5>PPLG</h5>
+            </div>
+          </div>
+      </div>
+      <div class="col-6 col-md-4" data-aos="fade-up" data-aos-delay="500">     
+        <div class="p-3 mb-2 bg-primary text-white">
+          <div class="card-body">
+            <h5>TJKT</h5>
+            </div>
+          </div>
+      </div>
+      <div class="col-6 col-md-4" data-aos="fade-up" data-aos-delay="500">     
+        <div class="p-3 mb-2 bg-danger text-white">
+          <div class="card-body">
+            <h5>TBSM</h5>
+            </div>
+          </div>
+      </div>
+      
+     
+      <div class="row text-center">
+    <div class="col-6 col-md-6" data-aos="fade-up" data-aos-delay="500">     
+        <div class="p-3 mb-2 bg-warning text-white">
+          <div class="card-body">
+            <h5>DKV</h5>
+            </div>
+          </div>
+      </div>
+      <div class="col-6 col-md-6" data-aos="fade-up" data-aos-delay="500">     
+        <div class="p-3 mb-2 bg-secondary text-white">
+          <div class="card-body">
+            <h5>TOI</h5>
+            </div>
+          </div>
+      </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="row bg-blue text-white mt-5 p-4 rounded fade-up delay-1">
+        <div class="col-md-3">
+          <strong>Alamat Sekolah</strong><br />
+          Jl. Depok, Sukamenak, Kec. Purbaratu, Kab. Tasikmalaya, Jawa Barat 46196
+        </div>
+        <div class="col-md-3">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.2131636317513!2d108.25189907357232!3d-7.329939972086937!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f59eeb6bda36f%3A0xa9e724a275da6c2d!2sSMK%20Negeri%204%20Tasikmalaya!5e0!3m2!1sid!2sid!4v1755587900137!5m2!1sid!2sid"
+            width="220"
+            height="150"
+            style="border: 0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+        <div class="col-md-3">sns</div>
+        <div class="col-md-3">link eksternal</div>
+        <div class="col-12 mt-3 text-center">&copy; 2025. All role</div>
+      </div>
+      <!-- Akhir Footer -->
+
+    </div>
+  </body>
+</html>
